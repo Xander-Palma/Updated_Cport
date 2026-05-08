@@ -14,40 +14,40 @@ export default {
     },
     extend: {
       colors: {
-        border: "hsl(0, 0%, 0%)", // Black
-        input: "hsl(0, 0%, 0%)", // Black
-        ring: "hsl(0, 0%, 0%)", // Black
-        background: "hsl(0, 0%, 78%)", // C7C9C9
-        foreground: "hsl(0, 0%, 0%)", // Black
+        border: "hsl(214 7% 84%)",
+        input: "hsl(210 9% 92%)",
+        ring: "hsl(214 9% 28%)",
+        background: "hsl(210 12% 96%)",
+        foreground: "hsl(214 14% 16%)",
         primary: {
-          DEFAULT: "hsl(0, 0%, 100%)", // White
-          foreground: "hsl(0, 0%, 0%)", // Black
+          DEFAULT: "hsl(218 9% 18%)",
+          foreground: "hsl(0 0% 100%)",
         },
         secondary: {
-          DEFAULT: "hsl(0, 0%, 100%)", // White
-          foreground: "hsl(0, 0%, 0%)", // Black
+          DEFAULT: "hsl(216 6% 30%)",
+          foreground: "hsl(0 0% 100%)",
         },
         destructive: {
-          DEFAULT: "hsl(0, 0%, 100%)", // White
-          foreground: "hsl(0, 0%, 0%)", // Black
+          DEFAULT: "hsl(210 18% 45%)",
+          foreground: "hsl(0 0% 100%)",
         },
         muted: {
-          DEFAULT: "hsl(0, 0%, 100%)", // White
-          foreground: "hsl(0, 0%, 0%)", // Black
+          DEFAULT: "hsl(210 11% 80%)",
+          foreground: "hsl(214 14% 16%)",
         },
         accent: {
-          DEFAULT: "hsl(0, 0%, 100%)", // White
-          foreground: "hsl(0, 0%, 0%)", // Black
+          DEFAULT: "hsl(210 10% 94%)",
+          foreground: "hsl(214 14% 16%)",
         },
         popover: {
-          DEFAULT: "hsl(0, 0%, 100%)", // White
-          foreground: "hsl(0, 0%, 0%)", // Black
+          DEFAULT: "hsl(0 0% 100%)",
+          foreground: "hsl(214 14% 16%)",
         },
         card: {
-          DEFAULT: "hsl(0, 0%, 41%)", // 6A6867
-          foreground: "hsl(0, 0%, 100%)", // White
+          DEFAULT: "hsl(0 0% 100%)",
+          foreground: "hsl(214 14% 16%)",
         },
-        navBorder: "hsl(0, 0%, 0%)", // Black
+        navBorder: "hsl(214 7% 84%)",
       },
       borderRadius: {
         lg: "var(--radius)",
